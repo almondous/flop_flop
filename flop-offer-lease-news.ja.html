@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同条件の4件、どれが選ばれる？ | FLOPPER FEED</title>
+<link rel="canonical" href="https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html"><link rel="alternate" hreflang="en" href="https://almondous.github.io/flop_flop/flop-offer-lease-news.html"><link rel="stylesheet" href="flop-offer-lease-news.css"></head>
+<body><main><nav><b>FLOPPER FEED</b><span>29 DEC 2026 / TESTNET</span><a href="flop-offer-lease-news.html">English</a></nav>
+<header><div><div class="label">SDK 0.19.1 / OFFER LEASE</div><h1>同条件の4件、どれが選ばれる？</h1><p>複数の買い手が同じ一覧を見れば、同じ募集に注文が集中しやすい。FLOP SDK 0.19.1は、買い手ごとに一時的な優先候補を返すよう、募集サーバーに依頼する。</p></div>
+<figure><div class="key"><span>募集別の選択回数</span><span>n = 400 × 3</span></div>
+<small>リースあり・常にAが先頭</small><div class="bar"><span style="width:100.0%">400</span></div>
+<small>リースあり・先頭をA→B→C→Dと交代</small><div class="bar"><span style="width:25.0%">100</span><span style="width:25.0%">100</span><span style="width:25.0%">100</span><span style="width:25.0%">100</span></div>
+<small>リースなし・同順位からランダム</small><div class="bar"><span style="width:27.5%">110</span><span style="width:25.25%">101</span><span style="width:27.5%">110</span><span style="width:19.75%">79</span></div>
+<figcaption>左からA〜D。上段のB〜Dは各0回。公開SDKの選択関数に模擬一覧を渡したオフライン試験の一例。順番の交代は試験側で指定。実注文は送っていない。</figcaption></figure></header>
+<article><section><h2>先に比べるのは預託額</h2><p>直接・長期セッションは募集取得時に <code>lease=1</code> を指定する。最低預託額が小さく、次に往復上限が多い募集が優先される。直接の場合は利用可能時間の長さも比較する。同順位ならリース付き応答の並びを尊重する。</p></section>
+<section><h2>30秒たつとどうなる？</h2><p>利用者が報告した30秒を模擬サーバーに設定した。29,999ミリ秒で候補から外れていたAは30,000ミリ秒に再登場し、別の買い手が同じ募集番号を選べた。リース切れだけでは先の注文の成否は分からない。再注文前に元のチャネルを照合したい。</p></section></article>
+<p>実際の競合率への効果は未確認。新しいチップ計算関数は手数料の8%を最小単位で切り捨てる。ウォレット送金に自動でチップが付くわけではない。</p>
+<footer><a href="https://github.com/flop-labs/network/releases/tag/sdk/v0.19.1">SDK 0.19.1 · 28 DEC 19:36 UTC</a><a href="https://github.com/flop-labs/network/issues/4624#issuecomment-8162283263">利用者の観測 #4624</a><span>FLOPPER FEED / 2026</span></footer></main></body></html>

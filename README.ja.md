@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — 最新記事
 
-- [Arete 27BがFLOPの公開モデル一覧に追加](https://almondous.github.io/flop_flop/flop-arete-text-news.ja.html)
-- [English edition / 英語版](https://almondous.github.io/flop_flop/flop-arete-text-news.html)
+- [同条件の4件、どれが選ばれる？](https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html)
+- [English edition / 英語版](https://almondous.github.io/flop_flop/flop-offer-lease-news.html)
 
 過去の記事：
+
+- [Arete 27BがFLOPの公開モデル一覧に追加](https://almondous.github.io/flop_flop/flop-arete-text-news.ja.html)
+- [English edition / 英語版](https://almondous.github.io/flop_flop/flop-arete-text-news.html)
 
 - [Qwen3-Coderが公開カタログの3枠目に](https://almondous.github.io/flop_flop/flop-coder-catalogue-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-coder-catalogue-news.html)

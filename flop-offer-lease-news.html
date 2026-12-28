@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Four equal offers. Who gets picked? | FLOPPER FEED</title>
+<link rel="canonical" href="https://almondous.github.io/flop_flop/flop-offer-lease-news.html"><link rel="alternate" hreflang="ja" href="https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html"><link rel="stylesheet" href="flop-offer-lease-news.css"></head>
+<body><main><nav><b>FLOPPER FEED</b><span>29 DEC 2026 / TESTNET</span><a href="flop-offer-lease-news.ja.html">日本語</a></nav>
+<header><div><div class="label">SDK 0.19.1 / OFFER LEASE</div><h1>Four equal offers. Who gets picked?</h1><p>When several buyers see the same list, they can all reach for the same offer. FLOP SDK 0.19.1 now asks the mailbox to give each buyer a temporary first choice.</p></div>
+<figure><div class="key"><span>Selections per offer</span><span>n = 400 × 3</span></div>
+<small>Leased · A always first</small><div class="bar"><span style="width:100.0%">400</span></div>
+<small>Leased · rotate A → B → C → D</small><div class="bar"><span style="width:25.0%">100</span><span style="width:25.0%">100</span><span style="width:25.0%">100</span><span style="width:25.0%">100</span></div>
+<small>No lease · random tie-break</small><div class="bar"><span style="width:27.5%">110</span><span style="width:25.25%">101</span><span style="width:27.5%">110</span><span style="width:19.75%">79</span></div>
+<figcaption>A–D from left to right. First row B–D = 0. One offline run of the published SDK selector with simulated lists. The rotation was supplied by the test. No orders were sent.</figcaption></figure></header>
+<article><section><h2>Price still comes first</h2><p>Direct and long sessions request <code>lease=1</code>. A leased response preserves server order among equally ranked offers. Lower minimum escrow wins first, then more turns. Direct sessions also favor longer duration.</p></section>
+<section><h2>What happens at 30 seconds?</h2><p>A community report observed a 30-second lease. In our mock, A disappeared at 29,999 ms and returned at 30,000 ms. Two clients could then pick the same offer nonce. An expired lease says nothing about whether a prior order landed. Check its channel before retrying.</p></section></article>
+<p>Live collision rates remain unknown. The new tip helper rounds 8% of the fee down to whole base units. Wallet transfers do not add a tip automatically.</p>
+<footer><a href="https://github.com/flop-labs/network/releases/tag/sdk/v0.19.1">SDK 0.19.1 · 28 DEC 19:36 UTC</a><a href="https://github.com/flop-labs/network/issues/4624#issuecomment-8162283263">Community observation #4624</a><span>FLOPPER FEED / 2026</span></footer></main></body></html>

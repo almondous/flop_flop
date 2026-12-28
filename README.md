@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — latest report
 
-- [Arete 27B joins FLOP’s public model catalogue](https://almondous.github.io/flop_flop/flop-arete-text-news.html)
-- [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-arete-text-news.ja.html)
+- [Four equal offers. Who gets picked?](https://almondous.github.io/flop_flop/flop-offer-lease-news.html)
+- [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html)
 
 Previous reports:
+
+- [Arete 27B joins FLOP’s public model catalogue](https://almondous.github.io/flop_flop/flop-arete-text-news.html)
+- [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-arete-text-news.ja.html)
 
 - [Qwen3-Coder takes a third public catalogue slot](https://almondous.github.io/flop_flop/flop-coder-catalogue-news.html)
 - [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-coder-catalogue-news.ja.html)
