@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — latest report
 
+- [Before you download a model](https://almondous.github.io/flop_flop/flop-batch-plan-news.html)
+- [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-batch-plan-news.ja.html)
+
+Previous reports:
 - [Four equal offers. Who gets picked?](https://almondous.github.io/flop_flop/flop-offer-lease-news.html)
 - [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html)
 
-Previous reports:
 
 - [Arete 27B joins FLOP’s public model catalogue](https://almondous.github.io/flop_flop/flop-arete-text-news.html)
 - [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-arete-text-news.ja.html)

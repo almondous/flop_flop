@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — 最新記事
 
+- [モデルをダウンロードする前に](https://almondous.github.io/flop_flop/flop-batch-plan-news.ja.html)
+- [English edition / 英語版](https://almondous.github.io/flop_flop/flop-batch-plan-news.html)
+
+過去の記事：
 - [同条件の4件、どれが選ばれる？](https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-offer-lease-news.html)
 
-過去の記事：
 
 - [Arete 27BがFLOPの公開モデル一覧に追加](https://almondous.github.io/flop_flop/flop-arete-text-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-arete-text-news.html)
