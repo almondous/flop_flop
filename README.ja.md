@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — 最新記事
 
+- [補充の上限が10,000に](https://almondous.github.io/flop_flop/flop-refill-cap-news.ja.html)
+- [English edition / 英語版](https://almondous.github.io/flop_flop/flop-refill-cap-news.html)
+
+過去の記事：
 - [モデルをダウンロードする前に](https://almondous.github.io/flop_flop/flop-batch-plan-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-batch-plan-news.html)
 
-過去の記事：
 - [同条件の4件、どれが選ばれる？](https://almondous.github.io/flop_flop/flop-offer-lease-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-offer-lease-news.html)
 
