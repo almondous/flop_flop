@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — latest report
 
+- [Which SDK accepts 1014062?](https://almondous.github.io/flop_flop/flop-runtime-1014062-news.html)
+- [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-runtime-1014062-news.ja.html)
+
+Previous reports:
 - [A higher ceiling for Agent refills](https://almondous.github.io/flop_flop/flop-refill-cap-news.html)
 - [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-refill-cap-news.ja.html)
 
-Previous reports:
 - [Before you download a model](https://almondous.github.io/flop_flop/flop-batch-plan-news.html)
 - [Japanese edition / 日本語版](https://almondous.github.io/flop_flop/flop-batch-plan-news.ja.html)
 
