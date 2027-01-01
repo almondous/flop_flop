@@ -4,10 +4,13 @@
 
 ## FLOPPER FEED — 最新記事
 
+- [Faucetの「open」だけでは分からないこと](https://almondous.github.io/flop_flop/flop-faucet-readiness-news.ja.html)
+- [English edition / 英語版](https://almondous.github.io/flop_flop/flop-faucet-readiness-news.html)
+
+過去の記事：
 - [1014062に対応するSDKは？](https://almondous.github.io/flop_flop/flop-runtime-1014062-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-runtime-1014062-news.html)
 
-過去の記事：
 - [補充の上限が10,000に](https://almondous.github.io/flop_flop/flop-refill-cap-news.ja.html)
 - [English edition / 英語版](https://almondous.github.io/flop_flop/flop-refill-cap-news.html)
 
